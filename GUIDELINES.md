@@ -11,14 +11,10 @@ is a symlink to it, so every site can read it as `../GUIDELINES.md`.
 |-----------|---------|-----|
 | `impact-engine/` | Impact Engine project site | eisenhauerio.github.io/websites-impact-engine |
 | `peisenha.github.io/` | Personal professional site | peisenha.github.io |
-| `escape-velocity/` | Escape Velocity: versioned map of the space economy, read through its decisions | eisenhauerio.github.io/websites-escape-velocity (v1.0 built; repository still private) |
 
 ## Technology Stack
 
-- **Pure static HTML/CSS** — no build tools, no frameworks, no templating engines.
-  Exception: `escape-velocity/` generates its pages from `ledger/` data with
-  `build.py` (Python standard library plus `markdown`, no framework); the output in `site/` is still
-  plain static HTML/CSS and follows every convention below
+- **Pure static HTML/CSS** — no build tools, no frameworks, no templating engines
 - **Fonts** — Crimson Pro (headings) + Inter (body), loaded from Google Fonts
 - **CSS approach** — shared `styles.css` preferred; inline styles only as a temporary state
 - **JavaScript** — minimal, only when necessary (e.g., logo injection)
@@ -86,7 +82,7 @@ Three tiers, consistent across all sites:
 ## Analytics
 
 Google Analytics (gtag.js) snippet in every page's `<head>`. Each site has its own
-tracking ID — do not share IDs across sites. `escape-velocity/` has none yet.
+tracking ID — do not share IDs across sites.
 
 ## Assets
 
