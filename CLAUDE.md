@@ -1,8 +1,8 @@
 # CLAUDE.md
 
-Shared conventions: `GUIDELINES.md` in this repo holds the cross-site standards for every
-site under `websites/` (design tokens, typography, responsive breakpoints, content principles).
-Changing it changes all of them.
+Shared conventions: `../../workbenches/websites/GUIDELINES.md` (repo `eisenhauerIO/workbenches-websites`)
+holds the cross-site standards for every site under `websites/` (design tokens, typography,
+responsive breakpoints, content principles). Changing it changes all of them.
 
 ## Project overview
 
@@ -51,7 +51,7 @@ automatically on push to main via `.github/workflows/deploy.yml` (publishes `sit
 
 ### Page structure
 
-The shared skeleton from `../GUIDELINES.md`; the `<header>` bottom border carries a 120px accent gradient overlay.
+The shared skeleton from the shared guidelines; the `<header>` bottom border carries a 120px accent gradient overlay.
 
 ### Section headings
 
