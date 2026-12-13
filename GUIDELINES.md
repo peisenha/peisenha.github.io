@@ -102,8 +102,6 @@ Every site repo must have all 5 root docs:
 | `BACKLOG.md` | Prioritized work queue with phased items |
 | `SPRINT.md` | Current deliverable (or "No active sprint.") |
 
-Follow the `bdc-code-docs` skill's schemas for structural conformance.
-
 ## Content Principles
 
 - **Result before method** — lead with what happened, then how
